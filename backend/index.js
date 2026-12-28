@@ -17,7 +17,7 @@ dotenv.config();
 const app = express();
 const PORT = process.env.PORT || 8080;
 app.use(cors({
-  origin: "https://melody-maker-melody-maker-frontend.vercel.app/", // Allow requests only from your React app's origin
+  origin: "http://localhost:3000/", // Allow requests only from your React app's origin
   methods: ["GET", "POST", "PUT", "DELETE"], // Allowed HTTP methods
   allowedHeaders: ["Content-Type", "Authorization"], // Allowed headers
 }));
